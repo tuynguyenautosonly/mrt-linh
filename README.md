@@ -10,6 +10,10 @@
 
 ![mrT and Linh overview](docs/social.svg)
 
+## Workshop update · 13 November 2026
+
+On 12 November we checked how two staging reports handle a repair order that stays open after technicians mark every job done. The morning handover and the KPI report agreed on its status. In a fictional example, the advisor can say “The technicians have finished the listed work. Final inspection is pending.” A delivery update still needs confirmation that the vehicle passed inspection. This check covers the reporting logic in staging. Its use during a live handover remains to be verified.
+
 ## Four portable skills for workshop work
 
 | Start here | Practical use |

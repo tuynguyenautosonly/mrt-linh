@@ -6,6 +6,10 @@
 
 [**Mở trang giới thiệu và thử demo →**](https://tuynguyenautosonly.github.io/mrt-linh/?lang=vi) · [English](README.md)
 
+## Cập nhật từ xưởng · 13/11/2026
+
+Ngày 12/11, nhóm kiểm tra tình huống kỹ thuật viên đã báo xong mọi hạng mục nhưng phiếu sửa chữa vẫn mở. Trên bản thử nghiệm, báo cáo giao ca buổi sáng và báo cáo KPI ghi nhận nhất quán trạng thái này. Ví dụ giả lập, cố vấn có thể nói “Kỹ thuật viên đã làm xong các hạng mục trên phiếu. Xe đang chờ nghiệm thu.” Để hẹn khách nhận xe, cố vấn còn cần xác nhận xe đã qua nghiệm thu. Nhóm đã kiểm tra logic báo cáo và còn phải kiểm chứng khi giao ca thực tế.
+
 ## Chọn skill theo việc cần làm
 
 | Skill | Tình huống sử dụng |
